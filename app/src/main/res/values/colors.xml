@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ألوان الموقع المستخرجة من osinet.net -->
+    <color name="primary">#1D86DC</color>
+    <color name="accent">#FF9900</color>
+    <color name="text">#464646</color>
+    <color name="white">#FFFFFF</color>
+    <color name="ic_launcher_background">#1D86DC</color>
+</resources>
